@@ -1,0 +1,48 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --primary:    #0d9488;
+  --primary-dk: #0f766e;
+  --primary-lt: #ccfbf1;
+  --accent:     #f59e0b;
+  --danger:     #ef4444;
+  --bg:         #f8fafc;
+  --card:       #ffffff;
+  --text:       #1e293b;
+  --muted:      #64748b;
+  --border:     #e2e8f0;
+  --radius:     10px;
+  --shadow:     0 2px 12px rgba(0,0,0,0.07);
+}
+
+body { font-family: 'Segoe UI', system-ui, sans-serif; background: var(--bg); color: var(--text); }
+a { text-decoration: none; color: inherit; }
+
+button { cursor: pointer; border: none; border-radius: var(--radius); font-size: 0.95rem; font-weight: 600; transition: opacity 0.15s, transform 0.1s; }
+button:hover  { opacity: 0.88; }
+button:active { transform: scale(0.97); }
+
+input, select, textarea { width: 100%; padding: 0.6rem 0.9rem; border: 1.5px solid var(--border); border-radius: var(--radius); font-size: 1rem; outline: none; transition: border-color 0.2s; font-family: inherit; }
+input:focus, select:focus, textarea:focus { border-color: var(--primary); }
+
+.btn-primary { background: var(--primary); color: #fff; padding: 0.65rem 1.4rem; }
+.btn-danger  { background: var(--danger);  color: #fff; padding: 0.55rem 1rem; font-size: 0.88rem; }
+.btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); padding: 0.55rem 1.2rem; }
+.btn-sm      { padding: 0.4rem 0.9rem; font-size: 0.85rem; }
+
+.card { background: var(--card); border-radius: var(--radius); box-shadow: var(--shadow); padding: 1.2rem; }
+
+.badge { display: inline-block; padding: 0.25rem 0.65rem; border-radius: 999px; font-size: 0.78rem; font-weight: 700; }
+.badge-received  { background: #dbeafe; color: #1d4ed8; }
+.badge-preparing { background: #fef9c3; color: #a16207; }
+.badge-ready     { background: #dcfce7; color: #15803d; }
+.badge-completed { background: #f1f5f9; color: #475569; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 1rem; }
+.flex      { display: flex; }
+.gap-1     { gap: 0.5rem; }
+.gap-2     { gap: 1rem; }
+.mt-2      { margin-top: 1rem; }
+.mt-3      { margin-top: 1.5rem; }
+.error-msg { color: var(--danger); font-size: 0.88rem; margin-top: 0.3rem; }
+.loading-state { text-align: center; padding: 4rem; color: var(--muted); font-size: 1.1rem; }

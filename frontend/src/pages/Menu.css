@@ -1,0 +1,13 @@
+.page-title { font-size: 1.8rem; font-weight: 800; margin-bottom: 1rem; }
+.category-tabs { flex-wrap: wrap; margin-bottom: 1.5rem; }
+.tab-btn { padding: 0.45rem 1.1rem; border-radius: 999px; background: var(--border); color: var(--text); font-size: 0.88rem; font-weight: 600; }
+.tab-active { background: var(--primary); color: #fff; }
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 1.2rem; padding-bottom: 3rem; }
+.menu-card { display: flex; flex-direction: column; gap: 0.5rem; transition: transform 0.15s; }
+.menu-card:hover { transform: translateY(-3px); }
+.menu-card-emoji { font-size: 2.8rem; text-align: center; padding: 0.5rem 0; }
+.menu-card-body  { display: flex; flex-direction: column; gap: 0.4rem; }
+.menu-card-body h3 { font-size: 1rem; font-weight: 700; }
+.menu-desc   { font-size: 0.83rem; color: var(--muted); min-height: 2.2em; }
+.menu-footer { display: flex; align-items: center; justify-content: space-between; margin-top: 0.4rem; }
+.menu-price  { font-size: 1.1rem; font-weight: 800; color: var(--primary); }
